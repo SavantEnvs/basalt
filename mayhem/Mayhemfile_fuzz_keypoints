@@ -1,0 +1,7 @@
+project: savantenvs/basalt
+target: fuzz_keypoints
+
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/fuzz_keypoints
+    libfuzzer: true
+    timeout: 10

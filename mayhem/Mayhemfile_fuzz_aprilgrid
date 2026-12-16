@@ -1,0 +1,11 @@
+project: savantenvs/basalt
+target: fuzz_aprilgrid
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_aprilgrid/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/fuzz_aprilgrid
+    libfuzzer: true
+    timeout: 10

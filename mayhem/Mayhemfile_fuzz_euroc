@@ -1,0 +1,11 @@
+project: savantenvs/basalt
+target: fuzz_euroc
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_euroc/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/fuzz_euroc
+    libfuzzer: true
+    timeout: 10

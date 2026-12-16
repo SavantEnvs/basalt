@@ -1,0 +1,7 @@
+project: savantenvs/basalt
+target: fuzz_apriltag
+
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/fuzz_apriltag
+    libfuzzer: true
+    timeout: 10

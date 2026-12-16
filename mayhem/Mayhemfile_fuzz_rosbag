@@ -1,0 +1,11 @@
+project: savantenvs/basalt
+target: fuzz_rosbag
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_rosbag/testsuite
+
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/fuzz_rosbag
+    libfuzzer: true
+    timeout: 10

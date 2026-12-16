@@ -1,0 +1,4 @@
+mayhem/build-fuzz
+mayhem/build-test
+build*
+cmake-build*

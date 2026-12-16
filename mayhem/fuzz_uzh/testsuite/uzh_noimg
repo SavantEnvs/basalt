@@ -1,0 +1,12 @@
+# id timestamp image_name
+0 1.0 img/0.png
+1 1.05 img/0.png
+#--
+# id timestamp wx wy wz ax ay az
+0 0.99 0.1 0.0 0.0 0.0 0.0 9.81
+1 1.0 0.1 0.0 0.0 0.0 0.0 9.81
+2 1.01 0.1 0.0 0.0 0.0 0.0 9.81
+#--
+# id timestamp tx ty tz qx qy qz qw
+0 1.0 0 0 0 0 0 0 1
+1 1.05 0.1 0 0 0 0 0 1

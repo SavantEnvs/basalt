@@ -1,0 +1,7 @@
+project: savantenvs/basalt
+target: fuzz_optical_flow
+
+cmds:
+  - cmd: /mayhem/mayhem/build-fuzz/fuzz_optical_flow
+    libfuzzer: true
+    timeout: 10
